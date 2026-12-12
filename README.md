@@ -18,7 +18,12 @@ This is a plugin for Strapi that provides endpoints to interact with the media l
   - [License](#license)
 
 
- - [Strapi v5 Support](#v5)
+ - [Strapi Version Support](#strapi-version-support)
+
+## Strapi Version Support
+
+- `2.x` releases target **Strapi v5** (`@strapi/strapi: >=5.0.0 <6.0.0`).
+- `1.x` releases target **Strapi v4** (`@strapi/strapi: ^4.4.5`). Install `strapi-plugin-file-system@1` if you're still on Strapi v4.
 
 ## Installation
 
@@ -140,16 +145,3 @@ Contributions are welcome! If you find any issues or want to add new features, f
 ## License
 
 This plugin is licensed under the MIT License. See the LICENSE file for more details.
-
-
-## v5
-
-If you are using Strapi v5; add this to your package.json to get rid of any version errors ✨
-
-```javascript
-"overrides": {
-  "strapi-plugin-file-system": {
-    "@strapi/strapi": "5.0.5"
-  }
-}
-```
